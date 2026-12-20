@@ -1,0 +1,32 @@
+/*FONTS.CSS*/
+/* YOUR CUSTOM FONTS CAN BE DEFINED HERE VIA CSS3 FONT-FACE TECHNOLOGY*/
+/* More info : http://nicewebtype.com/notes/2009/10/30/how-to-use-css-font-face/ */
+/*-------------------------------------------------------------------------------------------------------------------------------*/
+.font1 {
+  font-family: 'Fjalla One', sans-serif;
+}
+.font2 {
+  font-family: 'Courgette', cursive !important;
+}
+.font3 {
+  font-family: 'Open Sans', sans-serif;
+}
+
+@font-face {
+  font-family: Graphier;
+  src: url(Graphie-Regular.otf);
+}
+
+@font-face {
+  font-family: KorolevBold;
+  src: url(KorolevCompressedW04Bold.otf);
+}
+@font-face {
+  font-family: KorolevThin;
+  src: url(KorolevCompressedW04Thin.otf);
+}
+
+body,
+p {
+  font-family: Graphier !important;
+}
